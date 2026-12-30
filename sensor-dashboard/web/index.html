@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dock sensors · Live dashboard</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a class="brand" href="/" aria-label="Dock sensors home"><svg viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><path d="M3 18h22l-5 6H8zM9 17V6h4v11m3 0V3h4v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Dock sensors</a><div class="connection"><span class="status-dot" id="status-dot"></span><span id="connection">Connecting to Arduino</span></div></header>
+<main>
+<section class="intro"><div><h1>See every movement.</h1><p>Live tilt and acceleration from your two sensor sticks.</p></div><div class="actions"><button id="zero" class="primary" disabled>Set both to neutral</button><button id="download" disabled>Download last 60 s</button></div></section>
+<div class="connection-strip"><span id="status" role="status">Waiting for the local USB bridge…</span><span id="rate">— Hz</span></div>
+<div class="sensors" id="sensors"></div>
+<section class="help"><div><h2>Make a quick check</h2><p>Move one stick at a time to identify it. Hold both still in their starting positions, then select <strong>Set both to neutral</strong>. The angle reads how far each has tilted from that pose.</p></div><div><h2>What the readings mean</h2><p>Acceleration includes gravity: a resting stick reads about <strong>9.81 m/s²</strong> in total. Tilt follows gravity; rapid movement can briefly affect it. These readings show orientation, not distance or compass heading.</p></div></section>
+<footer><span>Pimoroni PIM745 · SparkFun I²C mux · UNO R4 WiFi</span><span>USB connected. Data stays on this Mac.</span></footer>
+<div class="toast" id="toast" role="status" hidden></div>
+</main><script type="module" src="app.js"></script></body></html>
